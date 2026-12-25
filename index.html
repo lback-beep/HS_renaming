@@ -1,0 +1,2221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="briefing">
+  <title>銘傳大學公共事務與行政管理學系（117 學年度預定更名：公共政策與法律學系）招生指南</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: warm stone-white paper */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      /* Ink */
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      /* Rules */
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+      --button-border: #c8c4b8;
+
+      /* Accents */
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --on-secondary: #ffffff;
+      --secondary-soft: #e7f0f3;
+      --tertiary: #785008;
+      --tag-bg: #f5e6c4;
+      --error: #b42318;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Noto Serif TC', 'Source Serif 4', serif;
+      --font-body: 'Noto Sans TC', 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Noto Sans TC', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+      --badge-radius: 2px;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.08em;
+
+      /* Shared semantic & focus tokens */
+      --positive: #2b6e52;
+      --positive-soft: #e8f3ee;
+      --warning: #785008;
+      --warning-soft: #f7eed9;
+      --focus: #1f4e5f;
+
+      /* Narrative type scale */
+      --display-size: clamp(2.125rem, 1.4rem + 2.6vw, 3.35rem);
+      --headline-size: clamp(1.625rem, 1.25rem + 1.4vw, 2.25rem);
+      --subhead-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.375rem);
+      --body-size: clamp(1rem, 0.98rem + 0.15vw, 1.09375rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-2xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1180px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    summary:focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography helpers */
+    h1, h2, h3 {
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+      margin: 0;
+      font-weight: 600;
+    }
+    p { margin: 0; }
+
+    .title {
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.15;
+    }
+    .section-title {
+      font-size: var(--headline-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.2;
+    }
+    .subhead {
+      font-family: var(--font-body);
+      font-size: var(--subhead-size);
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--on-surface);
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      font-weight: 600;
+      color: var(--secondary);
+      line-height: 1.55;
+      margin-top: var(--space-md);
+      max-width: 58ch;
+    }
+    .prose {
+      max-width: 65ch;
+      color: var(--on-surface);
+      line-height: 1.7;
+    }
+    .muted-note {
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+      line-height: 1.6;
+    }
+
+    /* Briefing Dossier Bar */
+    .dossier-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm) var(--space-md);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .dossier-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      white-space: nowrap;
+    }
+    .dossier-pill--en {
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      letter-spacing: 0;
+    }
+    .dossier-meta--latin {
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      background: var(--surface-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      letter-spacing: 0.06em;
+    }
+
+    /* Tags / Chips */
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background: var(--tag-bg);
+      color: var(--tertiary);
+      font-size: var(--label-size);
+      font-weight: 600;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      white-space: nowrap;
+    }
+    .tag--positive {
+      background: var(--positive-soft);
+      color: var(--positive);
+    }
+    .tag--secondary {
+      background: var(--secondary-soft);
+      color: var(--secondary);
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm) var(--space-md);
+      margin-top: var(--space-lg);
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+    }
+    .btn-secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--button-border);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container);
+    }
+    .btn-sm {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      font-size: 0.875rem;
+    }
+    .btn[aria-pressed="true"],
+    .btn.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Cards & Asides */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+    }
+    .figure-card .value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-variant-numeric: lining-nums tabular-nums;
+      font-size: clamp(1.85rem, 1.45rem + 1.2vw, 2.5rem);
+      line-height: 1.1;
+      color: var(--on-surface);
+    }
+    .aside-box {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-lg);
+      border-radius: 0 0 var(--rounded-lg) var(--rounded-lg);
+    }
+
+    /* Hero Section */
+    .hero-block {
+      display: grid;
+      gap: var(--space-xl);
+    }
+    .hero-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .hero-callout {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .rename-badge-box {
+      display: grid;
+      gap: var(--space-xs);
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .rename-arrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      font-weight: 600;
+    }
+
+    /* Quick Nav Strip */
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding: var(--space-md) 0;
+      border-top: 1px solid var(--outline-variant);
+      border-bottom: var(--section-rule);
+    }
+    .nav-jump {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 600;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-jump:hover {
+      background: var(--surface-container);
+    }
+    .nav-jump-num {
+      font-family: var(--font-label);
+      color: var(--secondary);
+      font-size: var(--label-size);
+    }
+
+    /* Headline KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .kpi-card {
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+    .kpi-label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--secondary);
+    }
+    .kpi-desc {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.5;
+    }
+
+    /* Section Layouts */
+    .editorial-section {
+      display: grid;
+      gap: var(--space-lg);
+      scroll-margin-top: var(--space-lg);
+    }
+    .split-asym {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .split-asym--reverse {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    }
+
+    /* Timeline list in Section 01 */
+    .timeline-list {
+      display: grid;
+      gap: var(--space-md);
+      margin-top: var(--space-sm);
+    }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: start;
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+    }
+    .timeline-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .timeline-year {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 0.875rem;
+      color: var(--on-primary-container);
+      background: var(--primary-container);
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--badge-radius);
+      white-space: nowrap;
+    }
+    .timeline-year--past {
+      background: var(--surface-container-low);
+      color: var(--secondary);
+      border: 1px solid var(--outline-variant);
+    }
+
+    /* Interactive Paradigm Compare (Section 01) */
+    .compare-box {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .compare-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .compare-panel {
+      padding: var(--space-lg);
+      border-radius: var(--rounded-lg);
+      border: var(--card-border);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .compare-panel--old {
+      background: var(--surface-container);
+    }
+    .compare-panel--new {
+      background: var(--surface-container-low);
+      border-top: 3px solid var(--secondary);
+    }
+
+    /* Section 02: Interactive Regional Map Schematic */
+    .schematic-wrap {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .schematic-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+    .node-btn-group {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .node-btn {
+      text-align: left;
+      justify-content: flex-start;
+      padding: var(--space-sm) var(--space-md);
+    }
+    .svg-node {
+      cursor: pointer;
+      transition: opacity var(--dur-micro) var(--ease-out);
+    }
+    .svg-node:hover { opacity: 0.88; }
+
+    /* Section 03: Chart & Labor Cards */
+    .chart-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      margin-bottom: var(--space-md);
+    }
+    .chart-canvas-wrap {
+      position: relative;
+      min-height: 340px;
+      width: 100%;
+    }
+    .market-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    /* Section 04: Career Explorer & Comparison Table */
+    .track-selector {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .track-btn {
+      display: grid;
+      gap: var(--space-xs);
+      text-align: left;
+      align-content: start;
+      min-height: 44px;
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      cursor: pointer;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .track-btn:hover {
+      background: var(--surface-container);
+    }
+    .track-btn[aria-selected="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+    .track-btn[aria-selected="true"] .track-btn-sub {
+      color: var(--primary-container);
+    }
+    .track-btn-sub {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--secondary);
+    }
+    .track-detail-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .notice-box {
+      background: var(--warning-soft);
+      border-left: 4px solid var(--tertiary);
+      padding: var(--space-md);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+    }
+
+    /* Tables */
+    .table-scroll {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9375rem;
+    }
+    thead th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface);
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-bottom: var(--section-rule);
+      white-space: nowrap;
+    }
+    tbody td {
+      padding: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Section 05: 4-Year Stepper & Resource Grid */
+    .stepper-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .step-btn {
+      display: grid;
+      gap: var(--space-xs);
+      text-align: left;
+      padding: var(--space-md);
+      min-height: 44px;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      cursor: pointer;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .step-btn:hover { background: var(--surface-container); }
+    .step-btn[aria-selected="true"] {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+    }
+    .step-btn[aria-selected="true"] .step-code {
+      color: var(--primary-container);
+    }
+    .step-code {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .card-wrapper { container-type: inline-size; }
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .resource-card {
+      display: grid;
+      gap: var(--space-sm);
+      align-content: start;
+    }
+    .resource-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    /* Section 06: Readiness Checklist & FAQ */
+    .checklist-grid {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-md);
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      cursor: pointer;
+      min-height: 44px;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .check-item:hover {
+      background: var(--surface-container);
+    }
+    .check-item input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--secondary);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .form-field {
+      display: grid;
+      gap: var(--space-xs);
+      margin-top: var(--space-md);
+    }
+    .field-label {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .field-textarea {
+      width: 100%;
+      min-height: 84px;
+      padding: var(--space-md);
+      border: var(--card-border);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+      line-height: 1.5;
+      resize: vertical;
+    }
+    .status-msg {
+      font-size: 0.875rem;
+      color: var(--positive);
+      font-weight: 600;
+      min-height: 1.25rem;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .faq-item {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      overflow: hidden;
+    }
+    .faq-summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-md) var(--space-lg);
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      min-height: 44px;
+    }
+    .faq-summary::-webkit-details-marker { display: none; }
+    .faq-summary:hover { background: var(--surface-container); }
+    .faq-body {
+      padding: 0 var(--space-lg) var(--space-lg);
+      color: var(--on-surface-variant);
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-md);
+      line-height: 1.65;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: var(--section-rule);
+      padding-top: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+      color: var(--on-surface-variant);
+      font-size: 0.875rem;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Bullet list clean styling */
+    .bullet-list {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .bullet-list li {
+      line-height: 1.6;
+    }
+
+    /* Responsive adjustments */
+    @container (max-width: 480px) {
+      .compare-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 900px) {
+      .hero-top,
+      .split-asym,
+      .split-asym--reverse,
+      .track-detail-card {
+        grid-template-columns: 1fr;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .track-selector,
+      .stepper-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-md) var(--space-2xl);
+        gap: var(--space-xl);
+      }
+      .kpi-grid,
+      .track-selector,
+      .stepper-bar,
+      .compare-grid,
+      .node-btn-group {
+        grid-template-columns: 1fr;
+      }
+      .chart-canvas-wrap {
+        min-height: 280px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- HERO & DOSSIER HEADER -->
+    <header class="hero-block">
+      <div class="dossier-bar">
+        <span class="dossier-pill dossier-pill--en">ADMISSIONS BRIEFING</span>
+        <span class="dossier-pill">117 學年度預定更名</span>
+        <span class="dossier-meta">銘傳大學社會科學院 · 桃園校區 · 學測／分科測驗選填專刊</span>
+      </div>
+
+      <div class="hero-top">
+        <div>
+          <h1 class="title">懂政策，也通法律：培養站在 AI 與永續治理前線的跨域法政人才</h1>
+          <p class="standfirst">
+            銘傳大學「公共事務與行政管理學系」預計於 117 學年度正式更名為「公共政策與法律學系」（Department of Public Policy and Law），打造橫跨公職法制、企業法遵與永續治理的雙棲人才基地。
+          </p>
+          <p class="prose" style="margin-top: var(--space-md);">
+            面對人工智慧監管、2050 淨零碳費與跨國企業合規等新時代考題，單純背誦條文或只懂傳統行政流程已不足以應對職場競爭。本系結合公共政策分析、法律規範訓練與 AI 數據工具應用，讓社會組與跨域學子在大學四年中，同時握有進軍公部門與高成長私部門的雙重鑰匙。
+          </p>
+          <div class="btn-row">
+            <a href="#career-explorer" class="btn btn-primary">
+              <span>探索四大高含金量職涯</span>
+            </a>
+            <a href="#readiness-check" class="btn btn-secondary">
+              <span>測驗我的法政適配度</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-callout" aria-label="更名轉型核心摘要">
+          <div class="rename-badge-box">
+            <span class="dossier-meta">系所升級轉型公告</span>
+            <div class="rename-arrow-row">
+              <span>公共事務與行政管理學系</span>
+              <span aria-hidden="true">→</span>
+              <span class="tag">117 學年度預定更名</span>
+            </div>
+            <div class="subhead" style="color: var(--secondary);">公共政策與法律學系</div>
+            <span class="dossier-meta dossier-meta--latin">Department of Public Policy and Law</span>
+          </div>
+          <ul class="bullet-list muted-note">
+            <li><strong>涵蓋全學制轉型：</strong>日間學士班（55 名）、日間碩士班（8 名）與碩士在職專班（25 名）整體同步升級。</li>
+            <li><strong>現有在學生權益保障：</strong>115–116 學年度入學者完整銜接新舊課表與法政雙主軸選修資源，畢業證書與選課權益受校務機制完整保障。</li>
+            <li><strong>桃園校區獨家區位：</strong>填補桃園校區法政跨域教育空白，與臺北校區法律相關學系跨院資源互補。</li>
+          </ul>
+        </aside>
+      </div>
+
+      <!-- QUICK SECTION JUMP NAV -->
+      <nav class="section-nav" aria-label="專刊章節導覽">
+        <a class="nav-jump" href="#vision"><span class="nav-jump-num">01</span> 更名願景與定位</a>
+        <a class="nav-jump" href="#taoyuan"><span class="nav-jump-num">02</span> 桃園校區優勢</a>
+        <a class="nav-jump" href="#outcomes"><span class="nav-jump-num">03</span> 就業實證數據</a>
+        <a class="nav-jump" href="#career-explorer"><span class="nav-jump-num">04</span> 四大職涯與資格</a>
+        <a class="nav-jump" href="#resources"><span class="nav-jump-num">05</span> 學習藍圖與資源</a>
+        <a class="nav-jump" href="#readiness-check"><span class="nav-jump-num">06</span> 適配自評與 Q&amp;A</a>
+      </nav>
+
+      <!-- HEADLINE METRICS -->
+      <section class="kpi-grid" aria-label="辦學實績關鍵指標">
+        <div class="figure-card kpi-card">
+          <span class="kpi-label">近五年即時就業率</span>
+          <div class="value">78%–88%</div>
+          <p class="kpi-desc">108 至 112 學年度畢業生即時就業率持續維持高檔，職場吸納力穩健。</p>
+        </div>
+        <div class="figure-card kpi-card">
+          <span class="kpi-label">碩士班畢業就業率</span>
+          <div class="value">96.15%</div>
+          <p class="kpi-desc">111 學年度追蹤調查碩士班工作滿意度（非常滿意＋滿意）合計達 90.91%。</p>
+        </div>
+        <div class="figure-card kpi-card">
+          <span class="kpi-label">實務導向教學占比</span>
+          <div class="value">45%</div>
+          <p class="kpi-desc">透過實習議會與民調教室、問題導向學習與雙師教學，縮短學用落差。</p>
+        </div>
+        <div class="figure-card kpi-card">
+          <span class="kpi-label">五年一貫留任比例</span>
+          <div class="value">約 80%</div>
+          <p class="kpi-desc">碩士班約八成生源來自本系大學部大四免碩士學費預修，五年拿雙學位。</p>
+        </div>
+      </section>
+    </header>
+
+    <!-- SECTION 01: VISION & TRANSFORMATION -->
+    <section id="vision" class="editorial-section reveal">
+      <div class="dossier-bar">
+        <span class="index-num">01</span>
+        <span class="dossier-pill">法政跨域整合</span>
+        <span class="dossier-meta dossier-meta--latin">STRATEGIC TRANSFORMATION · 117 ACADEMIC YEAR</span>
+      </div>
+
+      <h2 class="section-title">為何選擇「公共政策 × 法律」？打破單一國考框架的雙棲培育</h2>
+
+      <div class="split-asym">
+        <div class="prose" style="display: grid; gap: var(--space-md);">
+          <p>
+            過去高中生與家長看到「公共事務」或「行政管理」，往往直覺聯想到單一的公務人員考試；而看到傳統「法律系」，則直覺聯想到漫長的司法官與律師國考。然而在當代社會，無論是中央與地方政府推動淨零碳費、人工智慧監理，或是金融與科技大廠建立內部合規與對外溝通機制，<strong>光懂行政流程卻不熟悉法規風險，或只會背法條卻不懂政策脈絡與數據分析，都難以勝任核心決策幕僚。</strong>
+          </p>
+          <p>
+            這正是臺灣高教近年形成「法政跨域整合」浪潮的原因。本系預計於 117 學年度更名為「公共政策與法律學系」，正是以既有的公共治理、數據調查與專案管理強項為基礎，系統性深化實體法、公法及新興科技永續法制訓練，培育<strong>「懂政策脈絡與行政運作，同時具備法規解讀與制度設計能力」</strong>的雙棲人才。
+          </p>
+
+          <!-- Interactive Paradigm Comparison -->
+          <div class="figure-card compare-box card-wrapper">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+              <span class="subhead">點擊切換對照：更名轉型前後的培育差異</span>
+              <div class="compare-tabs" role="tablist" aria-label="培育差異對照項目">
+                <button type="button" class="btn btn-secondary btn-sm is-active" id="cmp-btn-0" onclick="selectCompare(0)" aria-pressed="true">核心競爭力</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="cmp-btn-1" onclick="selectCompare(1)" aria-pressed="false">職涯光譜</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="cmp-btn-2" onclick="selectCompare(2)" aria-pressed="false">科技與永續接軌</button>
+              </div>
+            </div>
+            <div class="compare-grid" id="compare-content">
+              <div class="compare-panel compare-panel--old">
+                <span class="tag">傳統單軌思維</span>
+                <strong id="cmp-old-title">偏重行政流程或純訴訟條文</strong>
+                <p class="muted-note" id="cmp-old-desc">傳統公行偏重文官體制與一般行政運作；傳統法律偏重司法訴訟與個案攻防，兩者之間長期存在政策評估與商業實務的斷層。</p>
+              </div>
+              <div class="compare-panel compare-panel--new">
+                <span class="tag tag--positive">117 法政雙主軸定位</span>
+                <strong id="cmp-new-title">政策脈絡 × 法規適用 × 數據實證</strong>
+                <p class="muted-note" id="cmp-new-desc">讓學生同時具備制度分析、法規風險評估與量化質化數據實作能力，無論投入公職法制部門或企業法遵幕僚皆能立即上手。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="aside-box">
+          <span class="dossier-meta">系所轉型演進脈絡</span>
+          <h3 class="subhead" style="margin-top: var(--space-xs); margin-bottom: var(--space-md);">深耕逾二十年的法政教育升級</h3>
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <span class="timeline-year timeline-year--past">88–92 年</span>
+              <div>
+                <strong>三軌體系奠基</strong>
+                <p class="muted-note">率先開辦碩士在職專班並延伸至金門、馬祖離島，隨後設立碩士班與學士班，建構學士、碩士與在職進修完整體系。</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year timeline-year--past">111 年 8 月</span>
+              <div>
+                <strong>深化行政管理與專案實務</strong>
+                <p class="muted-note">由「公共事務學系」更名為「公共事務與行政管理學系」，導入 AI、大數據與永續發展模組，並連續獲專案管理教學認證肯定。</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">117 學年度</span>
+              <div>
+                <strong>預定更名：公共政策與法律學系</strong>
+                <p class="muted-note">確立「公共政策 × 法律規範」雙主軸，系統性擴充核心法學與新興科技永續法制培訓，對接高成長企業法遵、政府關係與高階公職。</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 02: TAOYUAN CAMPUS ADVANTAGE -->
+    <section id="taoyuan" class="editorial-section reveal">
+      <div class="dossier-bar">
+        <span class="index-num">02</span>
+        <span class="dossier-pill">桃園校區獨家區位</span>
+        <span class="dossier-meta dossier-meta--latin">REGIONAL SYNERGY &amp; CAMPUS POSITIONING</span>
+      </div>
+
+      <h2 class="section-title">填補桃園校區法政教育空白：與臺北校區法律相關學系形成區位互補</h2>
+
+      <div class="split-asym--reverse split-asym">
+        <div class="schematic-wrap">
+          <!-- Pure Vector SVG Regional & Campus Synergy Schematic -->
+          <svg class="schematic-svg" viewBox="0 0 600 360" role="img" aria-label="銘傳大學桃園校區法政跨域資源聯動示意圖">
+            <rect x="0" y="0" width="600" height="360" fill="var(--surface-container-low)"></rect>
+            <!-- Subtle Grid Lines -->
+            <line x1="20" y1="60" x2="580" y2="60" stroke="var(--outline-variant)" stroke-width="1"></line>
+            <line x1="20" y1="300" x2="580" y2="300" stroke="var(--outline-variant)" stroke-width="1"></line>
+            <text x="24" y="42" fill="var(--on-surface-variant)" font-size="12" font-family="Geist Mono, Noto Sans TC, monospace">NORTHERN TAIWAN POLICY &amp; LAW NETWORK</text>
+
+            <!-- Connecting Lines -->
+            <line x1="210" y1="180" x2="430" y2="105" stroke="var(--secondary)" stroke-width="2" stroke-dasharray="5 4"></line>
+            <line x1="210" y1="180" x2="430" y2="185" stroke="var(--data-2)" stroke-width="2"></line>
+            <line x1="210" y1="180" x2="430" y2="265" stroke="var(--data-3)" stroke-width="2" stroke-dasharray="5 4"></line>
+
+            <!-- Primary Hub: Taoyuan Campus -->
+            <g class="svg-node" onclick="selectRegionNode(0)" tabindex="0" role="button" aria-label="檢視桃園校區本系基地優勢">
+              <rect id="svg-box-0" x="32" y="124" width="210" height="112" rx="6" fill="var(--primary)" stroke="var(--primary)" stroke-width="2"></rect>
+              <text x="48" y="154" fill="var(--primary-container)" font-size="12" font-weight="700" font-family="Noto Sans TC, sans-serif">CORE HUB · 桃園校區</text>
+              <text x="48" y="182" fill="var(--on-primary)" font-size="17" font-weight="700" font-family="Noto Serif TC, serif">公共政策與法律學系</text>
+              <text x="48" y="206" fill="var(--on-primary)" font-size="12" font-family="Noto Sans TC, sans-serif">法政雙主軸 × AI數位 × ESG法制</text>
+              <text x="48" y="224" fill="var(--primary-container)" font-size="11" font-family="Noto Sans TC, sans-serif">填補桃園校區法政跨域空白</text>
+            </g>
+
+            <!-- Node 1: Taipei Campus Cross-College -->
+            <g class="svg-node" onclick="selectRegionNode(1)" tabindex="0" role="button" aria-label="檢視臺北校區法學跨院互補">
+              <rect id="svg-box-1" x="366" y="74" width="202" height="62" rx="6" fill="var(--surface-container)" stroke="var(--secondary)" stroke-width="1.5"></rect>
+              <text x="382" y="99" fill="var(--secondary)" font-size="13" font-weight="700" font-family="Noto Sans TC, sans-serif">臺北校區｜法學跨院支援</text>
+              <text x="382" y="120" fill="var(--on-surface-variant)" font-size="12" font-family="Noto Sans TC, sans-serif">與法律／財法系區隔定位並資源共享</text>
+            </g>
+
+            <!-- Node 2: Greater North Industry & High Schools -->
+            <g class="svg-node" onclick="selectRegionNode(2)" tabindex="0" role="button" aria-label="檢視北北桃產業與實習網">
+              <rect id="svg-box-2" x="366" y="154" width="202" height="62" rx="6" fill="var(--surface-container)" stroke="var(--data-2)" stroke-width="1.5"></rect>
+              <text x="382" y="179" fill="var(--tertiary)" font-size="13" font-weight="700" font-family="Noto Sans TC, sans-serif">北北桃｜產業與公部門網</text>
+              <text x="382" y="200" fill="var(--on-surface-variant)" font-size="12" font-family="Noto Sans TC, sans-serif">緊鄰雙北桃園企業總部與高中合作圈</text>
+            </g>
+
+            <!-- Node 3: Offshore & Global -->
+            <g class="svg-node" onclick="selectRegionNode(3)" tabindex="0" role="button" aria-label="檢視離島治理與海外移動網絡">
+              <rect id="svg-box-3" x="366" y="234" width="202" height="62" rx="6" fill="var(--surface-container)" stroke="var(--data-3)" stroke-width="1.5"></rect>
+              <text x="382" y="259" fill="var(--positive)" font-size="13" font-weight="700" font-family="Noto Sans TC, sans-serif">金馬離島 × 海外雙聯交換</text>
+              <text x="382" y="280" fill="var(--on-surface-variant)" font-size="12" font-family="Noto Sans TC, sans-serif">地方永續治理經驗結合國際交流資源</text>
+            </g>
+
+            <text x="24" y="330" fill="var(--on-surface-variant)" font-size="12" font-family="Noto Sans TC, sans-serif">點選任一節點或下方按鈕，檢視各區位資源對考生的實質優勢</text>
+          </svg>
+
+          <div class="node-btn-group">
+            <button type="button" class="btn btn-secondary btn-sm node-btn is-active" id="reg-btn-0" onclick="selectRegionNode(0)" aria-pressed="true">01 桃園校區法政新基地</button>
+            <button type="button" class="btn btn-secondary btn-sm node-btn" id="reg-btn-1" onclick="selectRegionNode(1)" aria-pressed="false">02 臺北法學跨院互補</button>
+            <button type="button" class="btn btn-secondary btn-sm node-btn" id="reg-btn-2" onclick="selectRegionNode(2)" aria-pressed="false">03 北北桃生活與實習圈</button>
+            <button type="button" class="btn btn-secondary btn-sm node-btn" id="reg-btn-3" onclick="selectRegionNode(3)" aria-pressed="false">04 離島深耕與海外移動</button>
+          </div>
+        </div>
+
+        <div class="figure-card" style="display: grid; gap: var(--space-md);">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm);">
+            <span class="tag tag--secondary" id="reg-tag">區位焦點 01</span>
+            <span class="dossier-meta">互動檢視</span>
+          </div>
+          <h3 class="subhead" id="reg-title">填補桃園校區法律資源空白，結合行政與犯罪防治法學能量</h3>
+          <p class="prose" id="reg-body">
+            銘傳大學法律學系與財金法律學系主要集中於臺北校區，桃園校區過去並未設置單獨的法律學門。本系坐落於桃園校區，在原有公共行政與犯罪防治領域的法學師資基礎上推動「公共政策與法律」整合，讓桃竹苗與北北桃學子在桃園校區即可享有兼具政策高度與法制深度的完整教育。
+          </p>
+          <div class="aside-box" style="margin-top: var(--space-xs);">
+            <strong>給家長與考生的志願選填提醒</strong>
+            <p class="muted-note" id="reg-tip" style="margin-top: var(--space-xs);">
+              若孩子對傳統純訴訟導向（法官、律師單一賽道）最具熱忱，可考量臺北校區純法律系；若更期待「政策視野 × 法規應用 × 企業合規 × 數據分析」的寬廣職場選擇，桃園校區本系正是最佳互補選擇。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: EMPIRICAL OUTCOMES & MARKET DATA -->
+    <section id="outcomes" class="editorial-section reveal">
+      <div class="dossier-bar">
+        <span class="index-num">03</span>
+        <span class="dossier-pill">實證就業與產業需求</span>
+        <span class="dossier-meta dossier-meta--latin">GRADUATE OUTCOMES &amp; LABOR MARKET DEMAND</span>
+      </div>
+
+      <h2 class="section-title">用五年數據說話：78%–88% 即時就業率，迎向綠領與 AI 治理高薪缺口</h2>
+
+      <div class="split-asym">
+        <div class="figure-card">
+          <div class="chart-controls">
+            <div>
+              <h3 class="subhead" id="chart-title">近五年畢業生即時流向趨勢（108–112 學年度全學制）</h3>
+              <p class="muted-note" id="chart-subtitle">就業率持續維持高檔，且畢業生進修升學比例由 1% 顯著攀升至 14%</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-xs);">
+              <button type="button" class="btn btn-secondary btn-sm is-active" id="chart-btn-trend" onclick="switchChartMode('trend')" aria-pressed="true">五年流向趨勢</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="chart-btn-degree" onclick="switchChartMode('degree')" aria-pressed="false">學士 vs 碩士對比</button>
+            </div>
+          </div>
+
+          <div id="outcomes-chart-wrap" class="chart-canvas-wrap">
+            <canvas id="outcomesChart" aria-label="畢業生就業與升學統計圖表"></canvas>
+          </div>
+
+          <p class="muted-note" style="margin-top: var(--space-md); border-top: 1px solid var(--outline-variant); padding-top: var(--space-sm);" id="chart-source-note">
+            資料來源：本校 108–112 學年度畢業生即時就業相關比率統計（含學士班、碩士班與碩專班全部學制；各年度總人數分別為 83、68、69、75、58 人；待業率介於 0%–6%，112 學年度降至 2%）。
+          </p>
+        </div>
+
+        <div style="display: grid; gap: var(--space-md);">
+          <div class="aside-box">
+            <span class="tag tag--secondary">從數據看見更名轉型契機</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">為什麼要從一般行政「升級」到法政與合規？</h3>
+            <p class="muted-note" style="margin-top: var(--space-sm);">
+              根據 104 人力銀行《升學就業地圖》，本系畢業生近 <strong>63%</strong> 從事公共行政管理相關職務；但在過去，部分學士班畢業生初入職場仍集中於一般行政人員（30.3%）或零售服務領域（26.47%）。
+            </p>
+            <p class="muted-note" style="margin-top: var(--space-sm);">
+              透過更名強化法制訓練與企業法遵、ESG 實務能力，正是為了協助學生<strong>跨越基層行政門檻，直接對接企業法遵、政府關係（GR）、永續幕僚與高階法制公職</strong>。
+            </p>
+          </div>
+
+          <div class="figure-card">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-sm);">
+              <span class="kpi-label">升學進修意願跳升</span>
+              <span class="tag tag--positive">1% → 14%</span>
+            </div>
+            <p class="muted-note" style="margin-top: var(--space-xs);">
+              109–110 學年度升學率為 1%，111 學年度升至 7%，112 學年度更躍升至 <strong>14%</strong>（學士班近三年進修率約 10.20%），反映學生積極透過深造強化跨域專業競爭力。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Labor Market Evidence Cards -->
+      <div class="market-grid">
+        <div class="figure-card">
+          <span class="tag">環境部 × 104 人力銀行 2026 報告</span>
+          <div class="value" style="margin-top: var(--space-sm);">29,733 個／月</div>
+          <strong style="display: block; margin-top: var(--space-xs);">綠領與永續合規職缺創十年新高</strong>
+          <p class="muted-note" style="margin-top: var(--space-xs);">
+            受碳費徵收與永續揭露規範帶動，2026 上半年平均每月近 3 萬個綠領機會，整體月薪中位數達 <strong>5.7 萬元</strong>、上市櫃公司逾 <strong>7.6 萬元</strong>，具備 AI 與合規能力的跨域人才需求五年翻倍。
+          </p>
+        </div>
+
+        <div class="figure-card">
+          <span class="tag tag--secondary">國發會 2030 人才推估</span>
+          <div class="value" style="margin-top: var(--space-sm);">+3.3 萬人／年</div>
+          <strong style="display: block; margin-top: var(--space-xs);">科技與環境專業人員年均成長 2.0%</strong>
+          <p class="muted-note" style="margin-top: var(--space-xs);">
+            受 AI 數位轉型與淨零排碳驅動，資訊通訊人員年均成長達 <strong>4.4%</strong>；政府 AI 準備度在「政府治理」構面得分高達 <strong>84.71</strong>，急需懂得政策調適與法規衝擊評估的幕僚。
+          </p>
+        </div>
+
+        <div class="figure-card">
+          <span class="tag">資策會 &amp; 金融總會最新白皮書</span>
+          <div class="value" style="margin-top: var(--space-sm);">AI 治理 × 法遵</div>
+          <strong style="display: block; margin-top: var(--space-xs);">純法律背景已不足應付科技監理變局</strong>
+          <p class="muted-note" style="margin-top: var(--space-xs);">
+            《2027 未來人才白皮書》將「AI 治理人才（規範與風險管理）」列為核心新興職務；在金管會 AI 指引與永續金融評鑑要求下，金融與科技業急需兼具政策、法遵與數據協作能力的新血。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: FOUR-TRACK CAREER EXPLORER -->
+    <section id="career-explorer" class="editorial-section reveal">
+      <div class="dossier-bar">
+        <span class="index-num">04</span>
+        <span class="dossier-pill">四大職涯出路與資格路徑</span>
+        <span class="dossier-meta dossier-meta--latin">CAREER PATHWAYS &amp; QUALIFICATION TRANSPARENCY</span>
+      </div>
+
+      <h2 class="section-title">畢業後能走哪幾條路？四大高含金量出路與國家考試資格一次看懂</h2>
+      <p class="prose">
+        我們秉持對考生與家長誠實透明的原則，依據教育部與考選部現行規範，明確區分「畢業後可直接就業」、「須另行取得考試資格」與「進一步深造進修」三類進路。點擊下方任一軌道，檢視對應職務與高中生準備建議。
+      </p>
+
+      <div class="track-selector" role="tablist" aria-label="四大職涯進路選擇">
+        <button type="button" class="track-btn" id="track-tab-0" role="tab" aria-selected="true" onclick="selectCareerTrack(0)">
+          <span class="track-btn-sub">直接就業 · 成長最快</span>
+          <strong>01 企業法遵 / GR / ESG</strong>
+        </button>
+        <button type="button" class="track-btn" id="track-tab-1" role="tab" aria-selected="false" onclick="selectCareerTrack(1)">
+          <span class="track-btn-sub">須通過國家考試</span>
+          <strong>02 公職高普考與法制</strong>
+        </button>
+        <button type="button" class="track-btn" id="track-tab-2" role="tab" aria-selected="false" onclick="selectCareerTrack(2)">
+          <span class="track-btn-sub">須達學分門檻＋國考</span>
+          <strong>03 律師 / 司法官挑戰</strong>
+        </button>
+        <button type="button" class="track-btn" id="track-tab-3" role="tab" aria-selected="false" onclick="selectCareerTrack(3)">
+          <span class="track-btn-sub">國內外研究深造</span>
+          <strong>04 科法所 / 五年一貫</strong>
+        </button>
+      </div>
+
+      <div class="figure-card track-detail-card" id="track-panel" role="tabpanel">
+        <div style="display: grid; gap: var(--space-md);">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm);">
+            <span class="tag tag--positive" id="track-badge">直接就業路徑（無須國家執照）</span>
+            <span class="dossier-meta" id="track-sector">金融業 · 科技業 · 能源與生技產業 · 民意與智庫機構</span>
+          </div>
+          <h3 class="section-title" style="font-size: var(--subhead-size);" id="track-heading">企業法遵、政府關係（GR）與 ESG 永續公司治理幕僚</h3>
+          <p class="prose" id="track-summary">
+            近年金融、科技、能源與大型製造業高度受法規與永續準則監管，急需能追蹤政策變動、評估碳費與 AI 監管風險並建立內部合規制度的跨域幕僚。此軌道不需先通過國家執照考試，畢業即可透過實習與雙師資源直接搶攻企業高成長職缺。
+          </p>
+          <div id="track-notice-wrap"></div>
+        </div>
+
+        <div class="aside-box" style="display: grid; gap: var(--space-md);">
+          <div>
+            <span class="dossier-meta">代表性職務與報考目標</span>
+            <ul class="bullet-list" id="track-roles" style="margin-top: var(--space-xs);">
+              <li>企業法遵專員、風險管理專員</li>
+              <li>政府關係與公共事務（GR）專員</li>
+              <li>企業永續（ESG）與公司治理幕僚</li>
+              <li>國會／地方議會法案助理、智庫研究助理</li>
+            </ul>
+          </div>
+          <div style="border-top: 1px solid var(--outline-variant); padding-top: var(--space-sm);">
+            <span class="dossier-meta">在學培養方向與行動重點</span>
+            <p class="muted-note" id="track-prep" style="margin-top: var(--space-xs);">
+              培養產業政策衝擊評估、法條解讀與跨部門溝通能力，結合數據統計工具與企業法遵／GR 暑假實習，累積可展示的專案實績與外語溝通力。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full Comparison Table for Instant Scanning -->
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>資格類別</th>
+              <th>核心發展方向</th>
+              <th>主要投入行業／機構</th>
+              <th>代表職務或報考目標</th>
+              <th>資格備註</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="tag tag--positive">直接就業</span></td>
+              <td>企業法遵、GR 與 ESG 永續</td>
+              <td>金融、科技、能源、生技與大型製造業；民意機關、智庫、NGO／NPO</td>
+              <td>法遵／風控專員、政府關係專員、ESG 幕僚、法案助理、研究助理、人資與專案管理師</td>
+              <td>無須國家執照，搭配實務證照與企業實習即可直接進入職場。</td>
+            </tr>
+            <tr>
+              <td><span class="tag">須另具資格</span></td>
+              <td>公職體系與公務人員考試</td>
+              <td>中央與地方政府機關、政風、法制與調查安全機構</td>
+              <td>高普考（一般行政、一般民政、人事行政、法制、法律廉政）、調查局／國安局特考</td>
+              <td>須通過考選部國家考試；修足核心法學方向可挑戰高加給之「法制」類科。</td>
+            </tr>
+            <tr>
+              <td><span class="tag">須另具資格</span></td>
+              <td>司律專技與法律實務</td>
+              <td>法律事務所、司法機關、企業內部法務部門</td>
+              <td>律師、司法官、企業法務</td>
+              <td>更名本身不等同直接取得應考資格；須依《律師考試規則》第 5 條第 1 項第 2 款修畢指定科目至少 7 科、20 學分以上並通過國考。</td>
+            </tr>
+            <tr>
+              <td><span class="tag tag--secondary">進一步深造</span></td>
+              <td>國內外碩博士研究進修</td>
+              <td>國內頂大科法所、政研／公行所、商管與海外姊妹校</td>
+              <td>科際整合法律學研究所、學士後法研所、公共政策／數據治理碩士</td>
+              <td>可善用本系「五年一貫」方案，大四免碩士學費預修、約五年取得雙學位。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 05: LEARNING JOURNEY & RESOURCES -->
+    <section id="resources" class="editorial-section reveal">
+      <div class="dossier-bar">
+        <span class="index-num">05</span>
+        <span class="dossier-pill">四年養成與五大資源亮點</span>
+        <span class="dossier-meta dossier-meta--latin">COMPETENCY ROADMAP &amp; LEARNING INFRASTRUCTURE</span>
+      </div>
+
+      <h2 class="section-title">社會組也能駕馭的實戰育成：從四年能力藍圖到五大辦學後盾</h2>
+      <p class="prose">
+        針對近年畢業生回饋最需強化的溝通表達與問題解決能力，本系將全系平均實務課程比重提升至 <strong>45%</strong>，從大一即循序漸進導入實作工具、場域模擬與業師指導，讓不擅長繁複數理推導的社會組同學，也能透過應用導向學習建立跨領域硬實力。
+      </p>
+
+      <!-- Interactive 4-Year Progression Stepper -->
+      <div class="figure-card" style="display: grid; gap: var(--space-md);">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+          <h3 class="subhead">大學四年能力養成進階軸（點擊檢視各年級重心）</h3>
+          <span class="dossier-meta">學習方向與能力進程</span>
+        </div>
+
+        <div class="stepper-bar" role="tablist" aria-label="大學四年學習進程">
+          <button type="button" class="step-btn" id="step-btn-0" role="tab" aria-selected="true" onclick="selectYearStep(0)">
+            <span class="step-code">YEAR 01</span>
+            <strong>法政與數據啟蒙</strong>
+          </button>
+          <button type="button" class="step-btn" id="step-btn-1" role="tab" aria-selected="false" onclick="selectYearStep(1)">
+            <span class="step-code">YEAR 02</span>
+            <strong>制度分析與實體法</strong>
+          </button>
+          <button type="button" class="step-btn" id="step-btn-2" role="tab" aria-selected="false" onclick="selectYearStep(2)">
+            <span class="step-code">YEAR 03</span>
+            <strong>實習實戰與五年一貫</strong>
+          </button>
+          <button type="button" class="step-btn" id="step-btn-3" role="tab" aria-selected="false" onclick="selectYearStep(3)">
+            <span class="step-code">YEAR 04</span>
+            <strong>專題統整與職涯分流</strong>
+          </button>
+        </div>
+
+        <div class="aside-box" id="step-detail">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xs);">
+            <span class="tag tag--secondary" id="step-tag">大一｜基礎奠基期</span>
+            <strong id="step-focus">建立公共治理視野、基礎法學思維與程式統計入門</strong>
+          </div>
+          <p class="muted-note" id="step-desc">
+            從政治運作、行政原理與基礎公法入門，同步銜接大一資訊應用與基礎程式統計思維，協助社會組同學無痛跨越數據工具門檻，並開始探索公職、企業法遵與永續發展等多元職涯地圖。
+          </p>
+        </div>
+      </div>
+
+      <!-- 4 Competency Pillars -->
+      <div>
+        <h3 class="subhead" style="margin-bottom: var(--space-md);">四大核心學習方向</h3>
+        <div class="card-grid">
+          <div class="figure-card">
+            <span class="index-num">方向 A</span>
+            <h4 class="subhead" style="margin-top: var(--space-sm);">公共政策與民主治理</h4>
+            <p class="muted-note" style="margin-top: var(--space-xs);">
+              掌握政策規劃、執行評估、政府服務創新與議會地方治理脈絡，培養分析複雜公共議題與制定制度解方的核心能力。
+            </p>
+          </div>
+          <div class="figure-card">
+            <span class="index-num">方向 B</span>
+            <h4 class="subhead" style="margin-top: var(--space-sm);">核心法學與法制實務</h4>
+            <p class="muted-note" style="margin-top: var(--space-xs);">
+              紮實建立憲法、行政法等公法基礎，結合民法、刑法、商事與訴訟程序概念及法規研析訓練，支援法制國考與跨院選修。
+            </p>
+          </div>
+          <div class="figure-card">
+            <span class="index-num">方向 C</span>
+            <h4 class="subhead" style="margin-top: var(--space-sm);">AI 數位治理與數據分析</h4>
+            <p class="muted-note" style="margin-top: var(--space-xs);">
+              聚焦應用導向的實作工具訓練（含 Python、SPSS、MAXQDA 質性文本探勘、Power BI 與 CATI 調查系統），強化政策實證與數位監理即戰力。
+            </p>
+          </div>
+          <div class="figure-card">
+            <span class="index-num">方向 D</span>
+            <h4 class="subhead" style="margin-top: var(--space-sm);">ESG 永續與專案治理</h4>
+            <p class="muted-note" style="margin-top: var(--space-xs);">
+              融入聯合國永續發展目標（SDGs）三大核心指標與氣候法制議題，搭配政府採購實務與專案管理證照輔導（如 SPPA 進階認證、PMA）。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Resource Highlights -->
+      <div>
+        <h3 class="subhead" style="margin-bottom: var(--space-md);">五大特色學習場域與辦學資源</h3>
+        <div class="resource-grid">
+          <div class="figure-card resource-card">
+            <div class="resource-head">
+              <strong>專業實作情境場域</strong>
+              <i data-lucide="landmark" style="width: 18px; height: 18px; color: var(--secondary);" aria-hidden="true"></i>
+            </div>
+            <p class="muted-note">
+              校內建置<strong>實習議會教室</strong>、<strong>民意調查教室（配備 CATI 電腦輔助電話訪問系統）</strong>與智慧教學空間，導入虛擬會議、政策模擬與問題導向學習（PBL），在真實情境中練習溝通與決策。
+            </p>
+          </div>
+
+          <div class="figure-card resource-card">
+            <div class="resource-head">
+              <strong>業界雙師協同教學</strong>
+              <i data-lucide="users" style="width: 18px; height: 18px; color: var(--secondary);" aria-hidden="true"></i>
+            </div>
+            <p class="muted-note">
+              引進公私部門實務專家進入課堂共同授課，涵蓋數位金融風險、談判溝通與專案實戰。近三年已有超過 <strong>180 名</strong>學生參與雙師共授，並辦理多場專家實務講座，提前對接職場語言。
+            </p>
+          </div>
+
+          <div class="figure-card resource-card">
+            <div class="resource-head">
+              <strong>公私部門實習與轉正職網絡</strong>
+              <i data-lucide="briefcase" style="width: 18px; height: 18px; color: var(--secondary);" aria-hidden="true"></i>
+            </div>
+            <p class="muted-note">
+              規劃大三下至大四上行前培訓與暑期密集實習，涵蓋政府機關、40% 社會與非營利組織，並持續拓展企業法遵與公共事務部門。校友企業近三年提供 <strong>100 名</strong>實習機會，<strong>40% 畢業即轉正職</strong>，參與企業專案者平均起薪提升 <strong>10%–15%</strong>。
+            </p>
+          </div>
+
+          <div class="figure-card resource-card">
+            <div class="resource-head">
+              <strong>五年一貫學碩士預修機制</strong>
+              <i data-lucide="graduation-cap" style="width: 18px; height: 18px; color: var(--secondary);" aria-hidden="true"></i>
+            </div>
+            <p class="muted-note">
+              大學部三年級即可申請成為預修生，四年級先修研究所學分（免繳碩士學費），畢業後約一年即可取得碩士學位。目前本系碩士班約<strong>八成生源</strong>透過此機制留任深造，直接銜接 96.15% 高就業率表現。
+            </p>
+          </div>
+
+          <div class="figure-card resource-card">
+            <div class="resource-head">
+              <strong>海外姊妹校交換與國際視野</strong>
+              <i data-lucide="globe" style="width: 18px; height: 18px; color: var(--secondary);" aria-hidden="true"></i>
+            </div>
+            <p class="muted-note">
+              提供海外姊妹校短期交換、跨國移地教學（如英國合作移地學習與華東、南京等校短期進修）、雙聯學位規劃與海外 NGO 實習管道，並設有「國際交流與實習獎學金」與英語演講競賽培訓。
+            </p>
+          </div>
+
+          <div class="figure-card resource-card">
+            <div class="resource-head">
+              <strong>研究潛能與全國競賽表現</strong>
+              <i data-lucide="award" style="width: 18px; height: 18px; color: var(--secondary);" aria-hidden="true"></i>
+            </div>
+            <p class="muted-note">
+              鼓勵大學部學生爭取國科會大專學生研究計畫（111–113 學年度連續多件獲得核定，探討數位身分證個資爭議、AI 組織行為與能源政策等前瞻議題），並組隊挑戰全國政策提案、個案分析與英語演講賽事。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: READINESS CHECKLIST & FAQ -->
+    <section id="readiness-check" class="editorial-section reveal">
+      <div class="dossier-bar">
+        <span class="index-num">06</span>
+        <span class="dossier-pill">志向適配自評與家長 Q&amp;A</span>
+        <span class="dossier-meta dossier-meta--latin">SELF-ASSESSMENT &amp; FREQUENTLY ASKED QUESTIONS</span>
+      </div>
+
+      <h2 class="section-title">我適合就讀這個系嗎？考生志向檢核與家長最關心的五個問題</h2>
+
+      <div class="split-asym">
+        <!-- Interactive Self Assessment with Persistence -->
+        <div class="figure-card" style="display: grid; gap: var(--space-md);">
+          <div>
+            <span class="tag">互動自我檢核（狀態自動儲存）</span>
+            <h3 class="subhead" style="margin-top: var(--space-xs);">勾選最符合你期待的大學學習與職涯特質</h3>
+            <p class="muted-note">可由考生與家長共同討論勾選，系統將即時產生專屬的選填建議與申請面試準備焦點。</p>
+          </div>
+
+          <div class="checklist-grid" id="checklist-container">
+            <label class="check-item">
+              <input type="checkbox" id="chk-0" onchange="handleCheckChange()">
+              <span><strong>政策 × 法律雙軌興趣：</strong>我對社會與公共議題有感，也想學習法規制度，希望保留企業法遵、公職與深造的多元彈性，而非只走單一司法考試。</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="chk-1" onchange="handleCheckChange()">
+              <span><strong>破除純文組焦慮，想學數位工具：</strong>我願意從實作應用切入學習 AI 治理概念、Python、統計與質化分析軟體，讓自己在金融或科技產業更具競爭力。</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="chk-2" onchange="handleCheckChange()">
+              <span><strong>重視高就業率與實習銜接：</strong>我希望大學期間有系統化的企業／公部門實習與雙師課程，並看重學長姐實證就業率與轉正職機會。</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="chk-3" onchange="handleCheckChange()">
+              <span><strong>北北桃生活圈與五學年學碩規劃：</strong>我偏好在桃園校區就學，且有興趣評估「五年一貫」學碩士預修機制或申請海外交換、雙聯學習。</span>
+            </label>
+            <label class="check-item">
+              <input type="checkbox" id="chk-4" onchange="handleCheckChange()">
+              <span><strong>清楚並願意規劃進階門檻：</strong>若未來有意挑戰律師考試，我了解並願意依照考選部規範，透過系內法學選修模組或跨院輔修補足指定學分。</span>
+            </label>
+          </div>
+
+          <div class="aside-box" id="fit-result-box">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+              <span class="dossier-meta">適配度即時評估</span>
+              <span class="tag tag--secondary" id="fit-score-badge">已勾選 0 / 5 項</span>
+            </div>
+            <h4 class="subhead" style="margin-top: var(--space-xs);" id="fit-headline">尚未開始勾選——請從上方選擇感興趣的項目</h4>
+            <p class="muted-note" style="margin-top: var(--space-xs);" id="fit-advice">
+              勾選 1 項以上後，這裡會顯示你最契合的職涯發展方向，以及準備學測申請入學／分科測驗選填時的關鍵觀察點。
+            </p>
+          </div>
+
+          <div class="form-field">
+            <label class="field-label" for="family-note">考生／家長選填考量筆記（自動保存，不會遺失）</label>
+            <textarea class="field-textarea" id="family-note" oninput="handleNoteInput()" placeholder="例如：比較桃園校區交通與宿舍、想進一步詢問大三實習合作產業或五年一貫申請條件…"></textarea>
+          </div>
+
+          <div class="btn-row" style="margin-top: var(--space-xs);">
+            <button type="button" class="btn btn-primary btn-sm" onclick="exportSummary()">匯出評估摘要 (.txt)</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="reset-btn" onclick="handleReset(this)">重設檢核紀錄</button>
+            <span class="status-msg" id="save-status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div style="display: grid; gap: var(--space-md); align-content: start;">
+          <h3 class="subhead">高中生與家長常見疑問解答</h3>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary class="faq-summary">
+                <span>Q1｜現在選填「公共事務與行政管理學系」，117 學年度更名後權益會受影響嗎？</span>
+                <span class="index-num">01</span>
+              </summary>
+              <div class="faq-body">
+                完全不會受損，且享有完整升級資源。依教育部總量標準與校內規劃，本系已納入新舊課程銜接與替代抵免機制，保障現有在學生的選課權益、畢業條件與學位證書處理；更名係學士班、碩士班與碩專班全學制整體轉型，現在入學正好在大二、大三銜接更名後的完整法政跨域訓練與品牌紅利。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Q2｜這與銘傳臺北校區的「法律系／財金法律系」有什麼不同？</span>
+                <span class="index-num">02</span>
+              </summary>
+              <div class="faq-body">
+                兩者在區位、課程重心與職涯定位上屬於「互補」關係。臺北校區法律相關學系聚焦純法學與財經法務，以司法官、律師等傳統專技國考為核心；本系位於桃園校區，填補該校區缺少法律相關科系的空白，主軸為「公共政策分析 × 法學規範 × AI 數據與 ESG 合規」，適合希望兼顧公職法制、企業法遵與政府關係的學生。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Q3｜唸完「公共政策與法律學系」，可以直接報考律師或司法官嗎？</span>
+                <span class="index-num">03</span>
+              </summary>
+              <div class="faq-body">
+                須依《專門職業及技術人員高等考試律師考試規則》規定辦理。因「公共政策與法律學系」並非該規則第 5 條第 1 項第 1 款直接列舉之純法律系名，更名本身不等同直接取得應考資格；但有志報考者可依第 2 款規定，在學期間透過本系規劃的法學選修方向或校內跨院輔修機制，修習民法、刑法、商事法、訴訟法等指定科目至少 7 科、合計 20 學分以上（每科至多採計 3 學分），即可符合報考資格。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Q4｜社會組同學怕數學或程式，AI 與大數據課程會不會跟不上？</span>
+                <span class="index-num">04</span>
+              </summary>
+              <div class="faq-body">
+                本系設計以「社會科學與政策應用」為核心，而非培養資工工程師。從大一起循序引導同學運用統計分析、質性文本工具、視覺化儀表板與電腦輔助調查系統來解決真實的社會與產業問題（例如分析民意趨勢或法規衝擊），許多沒有理組背景的同學依然能在實作專案與國科會大專生研究計畫中表現亮眼。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-summary">
+                <span>Q5｜如果未來不想考公務員，這張學歷在民間企業有競爭力嗎？</span>
+                <span class="index-num">05</span>
+              </summary>
+              <div class="faq-body">
+                極具競爭力。在碳費、AI 監理與永續金融法規日趨嚴格的環境下，金融業、科技業、能源與大型製造業正大量招募「企業法遵專員」、「政府關係（GR）幕僚」與「ESG 永續治理人員」——這些職務最缺的就是「看得懂法規風險、又懂政府政策邏輯與數據分析」的跨域人才。本系亦提供大三暑期實習與企業／校友企業媒合，協助學生畢業前即與民間職場接軌。
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-sm);">
+        <strong>銘傳大學公共事務與行政管理學系（117 學年度預定更名為「公共政策與法律學系」）招生資訊專刊</strong>
+        <span class="dossier-meta">桃園校區 · 學測／分科測驗選填參考</span>
+      </div>
+      <p>
+        資料來源彙整：銘傳大學公共事務與行政管理學系 108–112 學年度畢業生即時就業相關比率統計、第四週期系所評鑑自評報告、117 學年度更名計畫書草案，以及國家發展委員會《2030 年整體人力需求推估》、環境部國家環境研究院與 104 人力銀行《2026 上半年綠領人才就業趨勢報告》、資策會與 1111 人力銀行《2027 未來人才白皮書》、金管會與台灣金融服務業聯合總會《115 年金融建言白皮書》公開資料。
+      </p>
+    </footer>
+
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    /* Read design tokens dynamically for Chart.js */
+    function getToken(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    /* Section 01: Paradigm Comparison Data */
+    const compareData = [
+      {
+        oldTitle: `偏重行政流程或純訴訟條文`,
+        oldDesc: `傳統公行偏重文官體制與一般行政運作；傳統法律偏重司法訴訟與個案攻防，兩者之間長期存在政策評估與商業實務的斷層。`,
+        newTitle: `政策脈絡 × 法規適用 × 數據實證`,
+        newDesc: `讓學生同時具備制度分析、法規風險評估與量化質化數據實作能力，無論投入公職法制部門或企業法遵幕僚皆能立即上手。`
+      },
+      {
+        oldTitle: `容易被誤解為單一國考路徑`,
+        oldDesc: `僅以公共事務或行政管理為名，常讓家長與考生誤以為只能報考一般行政公務員，難以辨識跨足私部門法務合規的潛力。`,
+        newTitle: `橫跨公私部門的四大高含金量軌道`,
+        newDesc: `明確銜接企業法遵與政府關係（GR）、ESG 永續幕僚、高普考一般與法制類科，以及科法所深造與司律法學學分門檻。`
+      },
+      {
+        oldTitle: `以傳統紙本理論與單向講述為主`,
+        oldDesc: `缺乏對數位科技監理、氣候淨零與商業合規工具的整合訓練，畢業生初入職場往往需要較長的再培訓時間。`,
+        newTitle: `AI 治理 × ESG 法制 × 45% 實作導向`,
+        newDesc: `將人工智慧監管、永續發展指標與數據調查工具深度融入學習方向，搭配業界雙師與暑期實習，畢業即具備職場即戰力。`
+      }
+    ];
+
+    function selectCompare(idx) {
+      const item = compareData[idx];
+      if (!item) return;
+      const oldT = document.getElementById('cmp-old-title');
+      const oldD = document.getElementById('cmp-old-desc');
+      const newT = document.getElementById('cmp-new-title');
+      const newD = document.getElementById('cmp-new-desc');
+      if (oldT) oldT.textContent = item.oldTitle;
+      if (oldD) oldD.textContent = item.oldDesc;
+      if (newT) newT.textContent = item.newTitle;
+      if (newD) newD.textContent = item.newDesc;
+
+      for (let i = 0; i < 3; i++) {
+        const btn = document.getElementById(`cmp-btn-${i}`);
+        if (btn) {
+          const active = i === idx;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+      }
+    }
+
+    /* Section 02: Regional Synergy Nodes */
+    const regionNodes = [
+      {
+        tag: `區位焦點 01`,
+        title: `填補桃園校區法律資源空白，結合行政與犯罪防治法學能量`,
+        body: `銘傳大學法律學系與財金法律學系主要集中於臺北校區，桃園校區過去並未設置單獨的法律學門。本系坐落於桃園校區，在原有公共行政與犯罪防治領域的法學師資基礎上推動「公共政策與法律」整合，讓桃竹苗與北北桃學子在桃園校區即可享有兼具政策高度與法制深度的完整教育。`,
+        tip: `若孩子對傳統純訴訟導向（法官、律師單一賽道）最具熱忱，可考量臺北校區純法律系；若更期待「政策視野 × 法規應用 × 企業合規 × 數據分析」的寬廣職場選擇，桃園校區本系正是最佳互補選擇。`
+      },
+      {
+        tag: `區位焦點 02`,
+        title: `與臺北校區法學院系跨院資源互補，擴大法政學習彈性`,
+        body: `本系更名並非閉門造車，而是與臺北校區法律相關學系建立跨院教學支援與資源共享機制。對於有志依《律師考試規則》第 5 條第 1 項第 2 款修畢指定法學學分的同學，校內完整法學資源與跨院輔修路徑將提供堅實後盾。`,
+        tip: `家長可放心：本系與臺北校區法律系在考生志願與職涯目標上有明確差異化，不會互相排擠，反而讓銘傳形成南北雙校區聯動的法政培育版圖。`
+      },
+      {
+        tag: `區位焦點 03`,
+        title: `立足北北桃都會生活與產業圈，串聯高中探索與企業實習`,
+        body: `本系長期深耕臺北市、新北市與桃園市等北臺灣高中端法政學群合作與模擬面試，並憑藉桃園校區鄰近北部高科技、製造與金融服務聚落的地理優勢，讓大三暑假實習與企業雙師資源更貼近真實產業脈動。`,
+        tip: `通勤或住宿皆便利的北北桃區位，加上緊密的高中—大學—企業端連結，有助學生從大一起就逐步累積在地人脈與實務履歷。`
+      },
+      {
+        tag: `區位焦點 04`,
+        title: `從金門、馬祖離島治理延伸至國際姊妹校雙聯交換`,
+        body: `本系長期於金門、馬祖設立碩士在職專班，累積了全國少見的地方自治與離島永續治理實戰經驗；同時積極推動海外姊妹校短期交換、跨國移地學習、雙聯學位與海外 NGO 實習，讓學生兼顧在地關懷與亞太國際視野。`,
+        tip: `透過系上與學校提供的「國際交流與實習獎學金」與英語簡報訓練，社會組學生也能自信走向國際政策與跨國企業舞台。`
+      }
+    ];
+
+    function selectRegionNode(idx) {
+      const node = regionNodes[idx];
+      if (!node) return;
+      const tagEl = document.getElementById('reg-tag');
+      const titleEl = document.getElementById('reg-title');
+      const bodyEl = document.getElementById('reg-body');
+      const tipEl = document.getElementById('reg-tip');
+      if (tagEl) tagEl.textContent = node.tag;
+      if (titleEl) titleEl.textContent = node.title;
+      if (bodyEl) bodyEl.textContent = node.body;
+      if (tipEl) tipEl.textContent = node.tip;
+
+      for (let i = 0; i < 4; i++) {
+        const btn = document.getElementById(`reg-btn-${i}`);
+        if (btn) {
+          const active = i === idx;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        }
+        const svgBox = document.getElementById(`svg-box-${i}`);
+        if (svgBox) {
+          if (i === 0) {
+            svgBox.setAttribute('stroke-width', idx === 0 ? '3' : '1.5');
+          } else {
+            svgBox.setAttribute('fill', idx === i ? 'var(--secondary-soft)' : 'var(--surface-container)');
+            svgBox.setAttribute('stroke-width', idx === i ? '2.5' : '1.5');
+          }
+        }
+      }
+    }
+
+    /* Section 03: Chart.js Graduate Outcomes */
+    let outcomesChartInstance = null;
+
+    function buildChart(mode) {
+      const canvas = document.getElementById('outcomesChart');
+      if (!canvas || typeof Chart === 'undefined') return;
+
+      if (outcomesChartInstance) {
+        outcomesChartInstance.destroy();
+      }
+
+      const c1 = getToken('--data-1');
+      const c2 = getToken('--data-2');
+      const c3 = getToken('--data-3');
+      const c4 = getToken('--data-4');
+      const gridColor = getToken('--outline-variant');
+      const textColor = getToken('--on-surface');
+      const mutedColor = getToken('--on-surface-variant');
+
+      const titleEl = document.getElementById('chart-title');
+      const subEl = document.getElementById('chart-subtitle');
+      const srcEl = document.getElementById('chart-source-note');
+
+      if (mode === 'trend') {
+        if (titleEl) titleEl.textContent = `近五年畢業生即時流向趨勢（108–112 學年度全學制）`;
+        if (subEl) subEl.textContent = `就業率穩定維持 78%–88%，升學率由 1% 顯著攀升至 14%，待業率維持低檔`;
+        if (srcEl) srcEl.textContent = `資料來源：本校 108–112 學年度畢業生即時就業相關比率統計（各年度樣本總人數分別為 83、68、69、75、58 人；其餘包含服役及準備考試等其他比率）。`;
+
+        outcomesChartInstance = new Chart(canvas.getContext('2d'), {
+          type: 'bar',
+          data: {
+            labels: [`108 學年度 (83人)`, `109 學年度 (68人)`, `110 學年度 (69人)`, `111 學年度 (75人)`, `112 學年度 (58人)`],
+            datasets: [
+              {
+                label: `即時就業率 (%)`,
+                data: [88, 79, 84, 83, 78],
+                backgroundColor: c1,
+                borderRadius: 3,
+                order: 2
+              },
+              {
+                label: `升學進修率 (%)`,
+                data: [2, 1, 1, 7, 14],
+                type: 'line',
+                borderColor: c2,
+                backgroundColor: c2,
+                borderWidth: 3,
+                pointRadius: 5,
+                tension: 0.25,
+                order: 1
+              },
+              {
+                label: `待業率 (%)`,
+                data: [0, 6, 1, 4, 2],
+                type: 'line',
+                borderColor: c4,
+                backgroundColor: c4,
+                borderWidth: 2,
+                borderDash: [4, 4],
+                pointRadius: 4,
+                tension: 0.2,
+                order: 0
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+              legend: {
+                position: 'top',
+                labels: { color: textColor, font: { size: 12, weight: '600' } }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(ctx) {
+                    const counts = {
+                      '即時就業率 (%)': [73, 54, 58, 62, 45],
+                      '升學進修率 (%)': [2, 1, 1, 5, 8],
+                      '待業率 (%)': [0, 4, 1, 3, 1]
+                    };
+                    const dsLabel = ctx.dataset.label || '';
+                    const headcount = counts[dsLabel] ? counts[dsLabel][ctx.dataIndex] : '';
+                    return `${dsLabel}: ${ctx.parsed.y}%（${headcount} 人）`;
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                grid: { display: false },
+                ticks: { color: mutedColor, font: { size: 12 } }
+              },
+              y: {
+                min: 0,
+                max: 100,
+                grid: { color: gridColor },
+                ticks: {
+                  color: mutedColor,
+                  callback: function(val) { return `${val}%`; }
+                }
+              }
+            }
+          }
+        });
+      } else {
+        if (titleEl) titleEl.textContent = `學士班 vs. 碩士班畢業生追蹤表現對比（111 學年度調查）`;
+        if (subEl) subEl.textContent = `碩士班就業率達 96.15%、滿意度逾九成，凸顯「五年一貫」深造價值`;
+        if (srcEl) srcEl.textContent = `資料來源：本校 113 年 7–12 月針對 111 學年度畢業生追蹤調查與第四週期系所評鑑自評報告（含工作滿意度「非常滿意＋滿意」比例與學士班校外實習助益度 55.88%）。`;
+
+        outcomesChartInstance = new Chart(canvas.getContext('2d'), {
+          type: 'bar',
+          data: {
+            labels: [`畢業生就業率`, `工作滿意度（滿意＋非常滿意）`],
+            datasets: [
+              {
+                label: `日間學士班 (%)`,
+                data: [75.51, 50.00],
+                backgroundColor: c1,
+                borderRadius: 4
+              },
+              {
+                label: `日間碩士班 (%)`,
+                data: [96.15, 90.91],
+                backgroundColor: c3,
+                borderRadius: 4
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: {
+                position: 'top',
+                labels: { color: textColor, font: { size: 12, weight: '600' } }
+              },
+              tooltip: {
+                callbacks: {
+                  label: function(ctx) {
+                    return `${ctx.dataset.label}: ${ctx.parsed.y}%`;
+                  }
+                }
+              }
+            },
+            scales: {
+              x: {
+                grid: { display: false },
+                ticks: { color: textColor, font: { size: 13, weight: '600' } }
+              },
+              y: {
+                min: 0,
+                max: 105,
+                grid: { color: gridColor },
+                ticks: {
+                  color: mutedColor,
+                  callback: function(val) { return `${val}%`; }
+                }
+              }
+            }
+          }
+        });
+      }
+    }
+
+    function switchChartMode(mode) {
+      buildChart(mode);
+      const btnTrend = document.getElementById('chart-btn-trend');
+      const btnDegree = document.getElementById('chart-btn-degree');
+      if (btnTrend) {
+        btnTrend.classList.toggle('is-active', mode === 'trend');
+        btnTrend.setAttribute('aria-pressed', mode === 'trend' ? 'true' : 'false');
+      }
+      if (btnDegree) {
+        btnDegree.classList.toggle('is-active', mode === 'degree');
+        btnDegree.setAttribute('aria-pressed', mode === 'degree' ? 'true' : 'false');
+      }
+    }
+
+    /* Section 04: Career Explorer */
+    const careerTracks = [
+      {
+        badge: `直接就業路徑（無須國家執照）`,
+        badgeClass: `tag tag--positive`,
+        sector: `金融業 · 科技業 · 能源與生技產業 · 民意與智庫機構`,
+        heading: `企業法遵、政府關係（GR）與 ESG 永續公司治理幕僚`,
+        summary: `近年金融、科技、能源與大型製造業高度受法規與永續準則監管，急需能追蹤政策變動、評估碳費與 AI 監管風險並建立內部合規制度的跨域幕僚。此軌道不需先通過國家執照考試，畢業即可透過實習與雙師資源直接搶攻企業高成長職缺。`,
+        notice: ``,
+        roles: [
+          `企業法遵專員、風險管理專員`,
+          `政府關係與公共事務（GR / Public Affairs）專員`,
+          `企業永續（ESG）與公司治理幕僚`,
+          `國會／地方議會法案助理、智庫研究助理、NPO 專案管理師`
+        ],
+        prep: `培養產業政策衝擊評估、法條解讀與跨部門溝通能力，結合數據統計工具與企業法遵／GR 暑假實習，累積可展示的專案實績與外語溝通力。`
+      },
+      {
+        badge: `須另具資格（通過公務人員國家考試）`,
+        badgeClass: `tag`,
+        sector: `中央部會 · 地方政府 · 政風與調查機關`,
+        heading: `公職高普考與「法制／法律廉政」進階文官`,
+        summary: `延續本系長期在一般行政、一般民政與人事行政高普考的強大優勢，更名後透過系統化深化民法、刑法與訴訟法訓練，更可協助有志公職的同學向上挑戰起薪與專業加給更高的「法制」類科、法律廉政，或調查局／國安局特考。`,
+        notice: `公職任用須通過考選部國家考試；本系協助同學於大一至大四即對照考科脈絡並強化行政程序與申論寫作。`,
+        roles: [
+          `高考三級／普考：一般行政、一般民政、人事行政`,
+          `進階高專業加給類科：高考法制、法律廉政`,
+          `特種考試：調查局特考、國安局特考、地方特考`,
+          `民意機關法制幕僚與國營事業行政法務人員`
+        ],
+        prep: `提早確認考選部各類科應試科目與學分對應，於在學期間紮實打好憲法、行政法與民刑法基礎，並善用申論解析與政策實作訓練。`
+      },
+      {
+        badge: `須另具資格（須達法定學分門檻＋通過專技國考）`,
+        badgeClass: `tag`,
+        sector: `法律事務所 · 司法機關 · 企業法務部門`,
+        heading: `律師、司法官與高階法務專業實務`,
+        summary: `若你的目標是成為執業律師、司法官或企業內部資深法務，大學四年的課程規劃必須精準對齊國家考試門檻。本系提供公開透明的法學選修規劃與跨院輔修資源，協助你一步步完成法定資格要求。`,
+        notice: `重要法規透明告知：依現行《專門職業及技術人員高等考試律師考試規則》第 5 條，「公共政策與法律學系」並非第 1 項第 1 款直接列舉之純法律系名，因此更名本身「不等同」直接取得律師或司法官應考資格。有志報考者須依第 2 款規定，透過系內法學選修模組或跨院輔修，修畢民法、刑法、商事法、訴訟法等指定科目至少 7 科、合計 20 學分以上（每科至多採計 3 學分），並通過國家考試。`,
+        roles: [
+          `執業律師（須符合《律師考試規則》資格並通過考試）`,
+          `司法官（法官、檢察官）`,
+          `大型企業法務專員／法務主管`,
+          `涉外與科技智財法務顧問`
+        ],
+        prep: `入學後即與導師盤點每學期修課清單，確保涵蓋考選部指定核心法學領域至少 7 科、20 學分以上，或進一步結合科法所深造。`
+      },
+      {
+        badge: `須進一步深造（國內外碩博士進修路徑）`,
+        badgeClass: `tag tag--secondary`,
+        sector: `頂尖大學科法所 · 政策與政治研究所 · 海外姊妹校`,
+        heading: `科際整合法律學研究所（科法所）、公行政研與雙聯深造`,
+        summary: `近年本系畢業生升學率從 1% 躍升至 14%，顯示越來越多學生選擇透過研究所放大跨域優勢。無論是考取臺大、政大、陽明交大等校科法所補足完整司律法學訓練，或透過本系「五年一貫」留在系上深化 AI 與永續政策研究，都是高回報的進階路線。`,
+        notice: `本系碩士班約八成生源來自大學部「五年一貫預修生方案」：大三申請、大四免碩士學費預修研究所學分、畢業後約一年即可取得碩士學位（碩士班就業率達 96.15%）。`,
+        roles: [
+          `國內各大學科際整合法律學研究所（科法所）／學士後法研所`,
+          `公共事務／公共政策／政治學研究所`,
+          `跨領域數據治理、資訊管理或商管（MBA）研究所`,
+          `海外姊妹校雙聯學位與國際政策研究機構`
+        ],
+        prep: `大二、大三即可參與國科會大專生研究計畫，培養量化／質化研究方法與專業英文簡報能力，並於大三評估申請「五年一貫」或海外交換。`
+      }
+    ];
+
+    function selectCareerTrack(idx) {
+      const t = careerTracks[idx];
+      if (!t) return;
+      const badgeEl = document.getElementById('track-badge');
+      const sectorEl = document.getElementById('track-sector');
+      const headEl = document.getElementById('track-heading');
+      const sumEl = document.getElementById('track-summary');
+      const noticeWrap = document.getElementById('track-notice-wrap');
+      const rolesEl = document.getElementById('track-roles');
+      const prepEl = document.getElementById('track-prep');
+
+      if (badgeEl) {
+        badgeEl.textContent = t.badge;
+        badgeEl.className = t.badgeClass;
+      }
+      if (sectorEl) sectorEl.textContent = t.sector;
+      if (headEl) headEl.textContent = t.heading;
+      if (sumEl) sumEl.textContent = t.summary;
+      if (prepEl) prepEl.textContent = t.prep;
+
+      if (noticeWrap) {
+        if (t.notice) {
+          noticeWrap.innerHTML = `<div class="notice-box">${t.notice}</div>`;
+        } else {
+          noticeWrap.innerHTML = ``;
+        }
+      }
+
+      if (rolesEl) {
+        rolesEl.innerHTML = t.roles.map(r => `<li>${r}</li>`).join('');
+      }
+
+      for (let i = 0; i < 4; i++) {
+        const tab = document.getElementById(`track-tab-${i}`);
+        if (tab) {
+          tab.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+        }
+      }
+    }
+
+    /* Section 05: 4-Year Stepper */
+    const yearSteps = [
+      {
+        tag: `大一｜基礎奠基期`,
+        focus: `建立公共治理視野、基礎法學思維與程式統計入門`,
+        desc: `從政治運作、行政原理與基礎公法入門，同步銜接大一資訊應用與基礎程式統計思維，協助社會組同學無痛跨越數據工具門檻，並開始探索公職、企業法遵與永續發展等多元職涯地圖。`
+      },
+      {
+        tag: `大二｜法政與數據深化期`,
+        focus: `強化實體法邏輯、政策評估工具與研究方法`,
+        desc: `深入學習民法、刑法等實體法架構與政策分析方法，並運用 SPSS、MAXQDA 與 Power BI 等量化質化工具進行民意與社會議題探索，同時可開始準備國科會大專生研究計畫或全國個案競賽。`
+      },
+      {
+        tag: `大三｜場域實戰與加速分流期`,
+        focus: `雙師共授、暑期密集實習與「五年一貫」啟動`,
+        desc: `透過業界專家協同教學、實習議會教室與民調教室（CATI）累積實戰經驗；下學期完成行前培訓並於暑假赴政府、非營利機構或企業實習。表現優異者可於大三申請「五年一貫」，大四免碩士學費預修研究所學分。`
+      },
+      {
+        tag: `大四｜統整發表與職涯起飛期`,
+        focus: `畢業專題成果展示、證照考取與跨界接軌`,
+        desc: `完成暑期實習成果發表與法政跨域專題研究，搭配專案管理證照（如 SPPA／PMA）與政府採購認證輔導；確認公職法制、企業法遵 GR、司律核心學分達標，或無縫銜接本系碩士班及國內外科法所深造。`
+      }
+    ];
+
+    function selectYearStep(idx) {
+      const s = yearSteps[idx];
+      if (!s) return;
+      const tagEl = document.getElementById('step-tag');
+      const focusEl = document.getElementById('step-focus');
+      const descEl = document.getElementById('step-desc');
+      if (tagEl) tagEl.textContent = s.tag;
+      if (focusEl) focusEl.textContent = s.focus;
+      if (descEl) descEl.textContent = s.desc;
+
+      for (let i = 0; i < 4; i++) {
+        const btn = document.getElementById(`step-btn-${i}`);
+        if (btn) btn.setAttribute('aria-selected', i === idx ? 'true' : 'false');
+      }
+    }
+
+    /* Section 06: Readiness Self-Assessment & State Persistence */
+    const state = {
+      checks: [false, false, false, false, false],
+      note: ''
+    };
+
+    function updateFitUI() {
+      const count = state.checks.filter(Boolean).length;
+      const badge = document.getElementById('fit-score-badge');
+      const head = document.getElementById('fit-headline');
+      const adv = document.getElementById('fit-advice');
+
+      if (badge) badge.textContent = `已勾選 ${count} / 5 項`;
+
+      if (!head || !adv) return;
+
+      if (count === 0) {
+        head.textContent = `尚未開始勾選——請從上方選擇感興趣的項目`;
+        adv.textContent = `勾選 1 項以上後，這裡會顯示你最契合的職涯發展方向，以及準備學測申請入學／分科測驗選填時的關鍵觀察點。`;
+      } else if (count <= 2) {
+        head.textContent = `初步契合：建議從「多元出路探索」切入`;
+        adv.textContent = `你已經看見「政策＋法律」跨領域的彈性價值！建議進一步點選上方「四大職涯探索器」中的企業法遵或公職路徑，並與家長討論是否偏好在北北桃生活圈就讀。`;
+      } else if (count <= 4) {
+        head.textContent = `高度契合：非常適合本系的「法政雙主軸」培育模式`;
+        adv.textContent = `你的特質與期待高度符合本系 117 更名方向。若報名學測個人申請，可在學習歷程自述中展現你對社會公共議題、法治思維或數據探究的興趣，並說明對企業法遵、永續治理或公職法制的未來藍圖。`;
+      } else {
+        head.textContent = `極高契合：兼具「雙棲職涯野心」與「五年一貫」潛力`;
+        adv.textContent = `你完全掌握了本系的核心優勢！入學後建議鎖定大三暑期企業／公部門實習與「五年一貫」預修計畫，並依職涯目標決定是否同步修習司律指定法學學分或申請海外交換。`;
+      }
+    }
+
+    async function persistState(messageText) {
+      const statusEl = document.getElementById('save-status');
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState({
+            checks: state.checks,
+            note: state.note
+          });
+        }
+        if (statusEl && messageText) {
+          statusEl.textContent = messageText;
+        }
+      } catch (err) {
+        if (statusEl) statusEl.textContent = `目前僅於本頁暫存檢核結果`;
+      }
+    }
+
+    function handleCheckChange() {
+      for (let i = 0; i < 5; i++) {
+        const el = document.getElementById(`chk-${i}`);
+        state.checks[i] = el ? Boolean(el.checked) : false;
+      }
+      updateFitUI();
+      persistState(`已更新並儲存檢核狀態`);
+    }
+
+    function handleNoteInput() {
+      const noteEl = document.getElementById('family-note');
+      state.note = noteEl ? noteEl.value : '';
+      persistState(`筆記已自動保存`);
+    }
+
+    function handleReset(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `再點一次確認重設`;
+        return;
+      }
+      btn.dataset.armed = 'false';
+      btn.textContent = `重設檢核紀錄`;
+
+      state.checks = [false, false, false, false, false];
+      state.note = '';
+      for (let i = 0; i < 5; i++) {
+        const el = document.getElementById(`chk-${i}`);
+        if (el) el.checked = false;
+      }
+      const noteEl = document.getElementById('family-note');
+      if (noteEl) noteEl.value = '';
+      updateFitUI();
+      persistState(`已重設檢核紀錄`);
+    }
+
+    function exportSummary() {
+      const labels = [
+        `政策 × 法律雙軌興趣`,
+        `願意學習 AI 治理與數據應用工具`,
+        `重視高就業率與公私部門實習銜接`,
+        `偏好北北桃生活圈與五年一貫／海外交換`,
+        `了解並願意規劃進階法學學分門檻`
+      ];
+      const selected = labels.filter((_, i) => state.checks[i]);
+      const headEl = document.getElementById('fit-headline');
+      const advEl = document.getElementById('fit-advice');
+
+      const lines = [
+        `【銘傳大學公共事務與行政管理學系（117 預定更名：公共政策與法律學系）】`,
+        `學測／分科測驗選填評估摘要`,
+        `----------------------------------------`,
+        `已勾選契合特質（${selected.length} / 5 項）：`,
+        selected.length > 0 ? selected.map(s => `- ${s}`).join('\n') : `- 尚未勾選項目`,
+        ``,
+        `適配評估：${headEl ? headEl.textContent : ''}`,
+        `建議方向：${advEl ? advEl.textContent : ''}`,
+        ``,
+        `考生／家長備忘筆記：`,
+        state.note ? state.note : `（尚未填寫筆記）`,
+        ``,
+        `提醒：若未來有志報考律師，須依《律師考試規則》第 5 條第 1 項第 2 款修畢指定法律科目至少 7 科、合計 20 學分以上。`
+      ].join('\n');
+
+      const statusEl = document.getElementById('save-status');
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === 'function') {
+        window.notebookAppApi.triggerFileDownload({
+          content: lines,
+          contentType: 'text/plain',
+          encoding: 'UTF-8',
+          filename: 'mcu_public_policy_law_assessment.txt'
+        });
+        if (statusEl) statusEl.textContent = `已匯出評估摘要 (.txt)`;
+      } else {
+        const blob = new Blob([lines], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'mcu_public_policy_law_assessment.txt';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        if (statusEl) statusEl.textContent = `已匯出評估摘要 (.txt)`;
+      }
+    }
+
+    /* Scroll Reveal Observer */
+    function initRevealObserver() {
+      const els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      els.forEach(el => observer.observe(el));
+    }
+
+    /* App Initialization */
+    async function initApp() {
+      if (typeof lucide !== 'undefined' && typeof lucide.createIcons === 'function') {
+        lucide.createIcons();
+      }
+
+      buildChart('trend');
+      initRevealObserver();
+
+      const svgNodes = document.querySelectorAll('.svg-node');
+      svgNodes.forEach((node, idx) => {
+        node.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectRegionNode(idx);
+          }
+        });
+      });
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            if (Array.isArray(saved.checks) && saved.checks.length === 5) {
+              state.checks = saved.checks.map(Boolean);
+              for (let i = 0; i < 5; i++) {
+                const el = document.getElementById(`chk-${i}`);
+                if (el) el.checked = state.checks[i];
+              }
+            }
+            if (typeof saved.note === 'string') {
+              state.note = saved.note;
+              const noteEl = document.getElementById('family-note');
+              if (noteEl) noteEl.value = state.note;
+            }
+          }
+        } catch (err) {
+          /* Gracefully continue with default empty state */
+        }
+      }
+
+      updateFitUI();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
